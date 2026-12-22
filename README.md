@@ -17,3 +17,7 @@ AI Website Summarizer allows users to enter a website URL and generate a concise
 
 **Project:** AI Website Summarizer  
 **Purpose:** Simplifying website research through AI-powered summarization.
+
+## Project Reference
+
+- [OpenAI API with Python – roadmap.sh](https://roadmap.sh/projects/openai-api-python)
